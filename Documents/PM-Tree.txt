@@ -18,8 +18,15 @@ mshnowshad@linux:~/Android apps/PhoneMentor$ tree -I '.git|.gradle|build'
 │       │   │       └── example
 │       │   │           └── phonementor
 │       │   │               ├── focus
+│       │   │               │   ├── AllowedApp.kt
+│       │   │               │   ├── AllowedAppsActivity.kt
+│       │   │               │   ├── AllowedAppsScreen.kt
+│       │   │               │   ├── AllowedAppsStore.kt
+│       │   │               │   ├── AppPickerRepository.kt
+│       │   │               │   ├── FocusGuardService.kt
 │       │   │               │   ├── FocusModeActivity.kt
 │       │   │               │   ├── FocusScreen.kt
+│       │   │               │   ├── FocusSessionManager.kt
 │       │   │               │   ├── FocusSetupActivity.kt
 │       │   │               │   └── FocusSetupScreen.kt
 │       │   │               ├── HomeScreen.kt
@@ -29,7 +36,8 @@ mshnowshad@linux:~/Android apps/PhoneMentor$ tree -I '.git|.gradle|build'
 │       │   │               │       ├── Color.kt
 │       │   │               │       ├── Theme.kt
 │       │   │               │       └── Type.kt
-│       │   │               └── UsageRepository.kt
+│       │   │               ├── UsageRepository.kt
+│       │   │               └── waterreminder
 │       │   ├── keepRules
 │       │   │   └── rules.keep
 │       │   └── res
@@ -66,7 +74,8 @@ mshnowshad@linux:~/Android apps/PhoneMentor$ tree -I '.git|.gradle|build'
 │       │       │   └── themes.xml
 │       │       └── xml
 │       │           ├── backup_rules.xml
-│       │           └── data_extraction_rules.xml
+│       │           ├── data_extraction_rules.xml
+│       │           └── focus_guard_service.xml
 │       └── test
 │           └── java
 │               └── com
@@ -90,6 +99,5 @@ mshnowshad@linux:~/Android apps/PhoneMentor$ tree -I '.git|.gradle|build'
 ├── local.properties
 └── settings.gradle.kts
 
-36 directories, 54 files
-mshnowshad@linux:~/Android apps/PhoneMentor$ 
+37 directories, 62 files
 

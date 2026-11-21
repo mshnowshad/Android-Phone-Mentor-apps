@@ -57,11 +57,14 @@ import kotlinx.coroutines.delay
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+import com.example.phonementor.waterreminder.WaterReminderActivity
+
 
 private data class Feature(val title: String, val icon: ImageVector)
 
 private val features = listOf(
     Feature("Focus mode", Icons.Outlined.CenterFocusStrong),
+    Feature("Water reminder", Icons.Outlined.WaterDrop),
     Feature("Quick controls", Icons.Outlined.ToggleOn),
     Feature("Allowed apps", Icons.Outlined.Apps),
     Feature("Shorts blocker", Icons.Outlined.VideocamOff),
@@ -235,6 +238,7 @@ fun HomeScreen() {
                 when (feature.title) {
                     "Focus mode" -> context.startActivity(Intent(context, FocusSetupActivity::class.java))
                     "Allowed apps" -> context.startActivity(Intent(context, AllowedAppsActivity::class.java))
+                    "Water reminder" -> context.startActivity(Intent(context, WaterReminderActivity::class.java))
                     else -> comingSoon(feature.title)
                 }
             }

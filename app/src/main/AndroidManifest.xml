@@ -64,6 +64,9 @@
             android:exported="false"
             android:theme="@style/Theme.PhoneMentor"
             android:screenOrientation="portrait" />
+        <activity
+            android:name=".waterreminder.WaterReminderActivity"
+            android:exported="false" />
 
         <!-- Accessibility Service — Focus Guard -->
         <service
