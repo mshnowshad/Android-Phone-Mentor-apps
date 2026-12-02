@@ -33,7 +33,15 @@ data class WaterReminderSetupUiState(
 ) {
     /** দিনে আনুমানিক কতবার রিমাইন্ডার আসবে */
     val reminderCount: Int
-        get() = ((sleepMinutes - wakeMinutes) / intervalMinutes).coerceAtLeast(0)
+        get() {
+            if (intervalMinutes <= 0 || wakeMinutes == sleepMinutes) return 0
+            val awakeMinutes = if (sleepMinutes > wakeMinutes) {
+                sleepMinutes - wakeMinutes
+            } else {
+                (24 * 60 - wakeMinutes) + sleepMinutes
+            }
+            return (awakeMinutes / intervalMinutes).coerceAtLeast(0)
+        }
 }
 
 /** ড্যাশবোর্ড স্ক্রিনের State */

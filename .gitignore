@@ -2,6 +2,8 @@
 .gradle/
 build/
 *.apk
+!.build-outputs/*.apk
+!APK_DOWNLOAD/*.apk
 *.aab
 
 # লোকাল কনফিগারেশন (আপনার কম্পিউটারের SDK পাথ ধারণ করে)
